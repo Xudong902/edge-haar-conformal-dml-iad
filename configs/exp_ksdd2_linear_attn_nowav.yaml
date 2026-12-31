@@ -1,0 +1,25 @@
+experiment_name: exp_08_ksdd2_linear_attn_nowav
+dataset: kolektorsdd2
+backbone: vit_small_patch14_dinov2.lvd142m
+pretrained: true
+img_size: 224
+batch_size: 32
+epochs: 35
+lr: 0.001
+num_threads: 4
+wav_dim: 18
+hidden_dim: 192
+num_blocks: 2
+drop_prob: 0.40
+wav_fusion_mode: zscore_cosine
+smooth_sigma: 4.0
+bottleneck_type: linear_attn
+use_wavelet: false
+wavelet_mode: cross_scale
+top_frac: 0.01
+train_ratio: 0.6
+val_ratio: 0.2
+cal_ratio: 0.2
+strict_count_check: true
+seeds: [42, 100, 2026]
+alphas: [0.01, 0.05, 0.10]

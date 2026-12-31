@@ -1,0 +1,24 @@
+experiment_name: exp_05_mvtec15_conv
+dataset: mvtec_ad
+backbone: vit_small_patch14_dinov2.lvd142m
+pretrained: true
+img_size: 224
+batch_size: 16
+epochs: 25
+lr: 0.001
+wav_dim: 18
+hidden_dim: 192
+num_blocks: 2
+drop_prob: 0.40
+wav_weight: 0.35
+wav_loss_w: 0.50
+smooth_sigma: 4.0
+bottleneck_type: conv
+use_wavelet: true
+wavelet_mode: cross_scale
+top_frac: 0.01
+train_ratio: 0.6
+val_ratio: 0.2
+cal_ratio: 0.2
+seeds: [42, 100, 2026]
+alphas: [0.01, 0.05, 0.10]

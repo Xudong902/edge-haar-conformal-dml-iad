@@ -1,0 +1,14 @@
+torch
+torchvision
+timm
+numpy
+scipy
+scikit-learn
+scikit-image
+PyWavelets
+pyyaml
+Pillow
+psutil
+matplotlib
+onnx
+onnxruntime-directml
